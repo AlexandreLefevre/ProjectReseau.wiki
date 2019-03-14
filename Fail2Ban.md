@@ -2,8 +2,8 @@ Fail2Ban, en deux mots, c’est un petit utilitaire qui permet de configurer le 
 
 ## notre configuration:
 
-![](C:\Users\gille\OneDrive\Bureau\fail2ban\3.PNG)
-![](file:///C:/Users/gille/OneDrive/Bureau/fail2ban/3.PNG)
-![](C:\Users\gille\OneDrive\Bureau\fail2ban\2.PNG)
+![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/IMG/3.PNG)
 
-![](C:\Users\gille\OneDrive\Bureau\fail2ban\1.PNG)
+![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/IMG/2.PNG)
+
+![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/IMG/1.PNG)
