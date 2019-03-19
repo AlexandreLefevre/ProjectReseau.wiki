@@ -4,7 +4,7 @@ Il nous est demandé de répondre aux besoins d’une entreprise fictive. L’ob
 
 Ce wiki est ecrit par le groupe n°17 composé de :            
 -Nathan Henri         
--Timothy Gilles`                     
+-Timothy Gilles                     
 -Alexandre Lefèvre
 
 ## Table des matières : 
