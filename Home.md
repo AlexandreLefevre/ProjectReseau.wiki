@@ -8,7 +8,7 @@ Ce wiki est ecrit par le groupe n°17 composé de :
 -Alexandre Lefèvre
 
 ## Table des matières : 
-- Sécurité ssh
+- Sécurit2
 - Dns
 - Web
 - Envoi de mail
