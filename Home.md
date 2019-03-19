@@ -1,10 +1,10 @@
-                                 Welcome to the ProjectReseau wiki!
+                                    Welcome to the ProjectReseau wiki!
+Woody toys est un projet dans le cadre du cours d’administration réseau et réseaux II.
+Il nous est demandé de répondre aux besoins d’une entreprise fictive. L’objectif est d’intégrer l’ensemble des services d’ici la fin de semestre à votre réseau, que nous devrons défendre lors de l’examen final. Nous utiliserons des VPS qui ont été mis à notre disposition. Nous serons évalués d’une part sur l’évolution de notre travail au cours du semestre, et d’autres part sur la version finale.
 
-![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/IMG/20602546-nuage-sch%C3%A9ma-de-r%C3%A9seau-informatique-illustration-vectorielle-couches-pour-une-manipulation-facile-et-la-.jpg)
-
-groupe n°17   ||
-   Nathan Henri  ||
-   Timothy Gilles  ||
-     Alexandre Lefèvre
+Ce wiki est ecrit par le groupe n°17 composé de : 
+-Nathan Henri
+-Timothy Gilles
+-Alexandre Lefèvre
 
 
