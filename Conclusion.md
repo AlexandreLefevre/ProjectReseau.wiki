@@ -2,7 +2,7 @@
 ## Mission 1 : 
 - Nous avons créé notre github où nous feront un wiki et nous déposerons les configurations utilisées. 
 
--Nous avons sécurisés nos VPS grâce a Fail2Ban (La config se trouve sur notre github) ainsi qu’avec les clefs d’authentification. Vps refusent l'accès SSH(root).
+- Nous avons sécurisés nos VPS grâce a Fail2Ban (La config se trouve sur notre github) ainsi qu’avec les clefs d’authentification. Vps refusent l'accès SSH(root).
 
 - Nous avons créé un DNS : 
 a) Un fichier name.conf : Reprenant les includes des configurations plus comme option, local et zone.
