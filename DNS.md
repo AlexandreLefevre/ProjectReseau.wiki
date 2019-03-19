@@ -1,7 +1,7 @@
 # Création du DNS
 
 - Nous avons créé un DNS :                                                                    
-a) Un fichier name.conf : Reprenant les includes des configurations plus comme option, local et zone.
+a) Un fichier name.conf : Reprenant les includes des configurations plus comme option, local et zone.                      
 b) Un fichier name.conf.option : Il contient l’accesList qui permet les requêtes envoyés par les adresses ip spécifiques (les nôtres).                                               
 c) Un fichier name.conf.local : Il va spécifier si c’est un employé accède au services ou un client.                   
 d) Un fichier name.conf.zone : pour spécifier les différentes zones (Employe, Client ..).                     
