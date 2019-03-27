@@ -15,4 +15,6 @@ Ce wiki est ecrit par le groupe n°17 composé de :
 
 ### Schéma logique
 
+![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/IMG/shemaReseau.PNG)
+
 ### Schéma physique
