@@ -1,4 +1,4 @@
-# SSH
+# 1.1) SSH
 
 1)Création de l’utilisateur sur le serveur OVH 
    -adduser  « name »   alexandre             
@@ -20,7 +20,7 @@
    -Pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte             
    -Redemarrer service SSH tapez ‘sudo service sshd restart’           
 
-# Fail2Ban
+# 1.2) Fail2Ban
 
 Fail2Ban, en deux mots, c’est un petit utilitaire qui permet de configurer le parefeu iptables de Linux à la volée. Vous lui donnez une liste de règles, lesquelles lui permettent de détecter si quelqu’un tente de bruteforcer votre SSH, de vous faire un DoS sur Apache etc, et à la volée, Fail2Ban prend les mesures qui s’imposent pour vous prémunir de ces attaques.
 
