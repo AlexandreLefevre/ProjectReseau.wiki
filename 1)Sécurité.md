@@ -15,7 +15,7 @@
 3)Génération de la clé chiffrer pour l’accès à notre compte                   
    -Tapez la commande ‘ssh-keygen –t rsa –b 4096’                         
    -Tapez  la commande ‘ssh-copy-id –i  ~/.ssh/id_rsa.pub ‘                              
-   -Editer le fichier ‘/etc/ssh/sshd_config’ modifier ‘PasswordAuthentification yes’ en ‘PasswordAuthentification no’ et        
+   -Editer le fichier ‘/etc/ssh/sshd_config’ modifier ‘PasswordAuthentification yes’ en ‘PasswordAuthentification no’ et
    ‘permitRootLogin yes’ en ‘permitRootLogin no’                                 
    -Pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte             
    -Redemarrer service SSH tapez ‘sudo service sshd restart’           
