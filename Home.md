@@ -18,3 +18,5 @@ Ce wiki est ecrit par le groupe n°17 composé de :
 ![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/SCHEMA-LOGIQUE/schemaLogique.PNG)
 
 ### Schéma physique
+
+![](https://github.com/AlexandreLefevre/ProjectReseau/blob/master/SCHEMA-PHYSIQUE/SchemaPhysique.PNG)
