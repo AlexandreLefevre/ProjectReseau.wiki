@@ -1,27 +1,24 @@
 #SSH
 
-1)		Création de l’utilisateur sur le serveur OVH 
+1)Création de l’utilisateur sur le serveur OVH 
+   -adduser  « name »   alexandre
+   -Passwd « password » ******
 
-	adduser  « name »   alexandre
-	Passwd « password » ******
+2)Création du compte prof
+   -adduser   vvandens
+   -Passwd   *********
+   -Editer fichier ‘/etc/sudoers’ en ajoutant la ligne :
+   ‘vvandens ALL=(ALL) ALL’ après la même ligne root
+   -Se connecter au compte vvandens et ajouter dans ‘/home/vvandens/.ssh’
+    la clé publique fournit par la prof dans moodle
 
-2)	 Création du compte prof
-
-	adduser   vvandens
-	Passwd   *********
-	Editer fichier ‘/etc/sudoers’ en ajoutant la ligne :
-‘vvandens ALL=(ALL) ALL’ après la même ligne root
-	Se connecter au compte vvandens et ajouter dans ‘/home/vvandens/.ssh’ la clé publique fournit par la prof dans moodle
-
-3)	Génération de la clé chiffrer pour l’accès à notre compte
-
-	Tapez la commande ‘ssh-keygen –t rsa –b 4096’
-	Tapez  la commande 
-‘ssh-copy-id –i  ~/.ssh/id_rsa.pub ‘
-	Editer le fichier ‘/etc/ssh/sshd_config’ modifier ‘PasswordAuthentification yes’ en ‘PasswordAuthentification no’ et ‘permitRootLogin yes’ en ‘permitRootLogin no’
-	(A faire sur le serveur) pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte
-	Redemarrer service SSH tapez ‘sudo service sshd restart’
-
+3)Génération de la clé chiffrer pour l’accès à notre compte
+   -Tapez la commande ‘ssh-keygen –t rsa –b 4096’
+   -Tapez  la commande ‘ssh-copy-id –i  ~/.ssh/id_rsa.pub ‘
+   -Editer le fichier ‘/etc/ssh/sshd_config’ modifier ‘PasswordAuthentification yes’ en ‘PasswordAuthentification no’ et 
+   ‘permitRootLogin yes’ en ‘permitRootLogin no’
+   -Pour les deux dossiers ‘.ssh’ (prof et vous) changer les permissions en tapant ‘chmod 0600 ~/.ssh/*’ sur chaque compte
+   -Redemarrer service SSH tapez ‘sudo service sshd restart’
 
 # Fail2Ban
 
